@@ -2,3 +2,4 @@
 
 Ссылка на [**спецификацию**](https://drive.usercontent.google.com/download?id=1olvwpqeqerrRc1l0Artqewu8NcaqC0Pn&export=download&authuser=0&confirm=t&uuid=b4b1b9aa-7edf-4ad4-bd7e-5904d786093f&at=APvzH3rHATv1QrzwkDQO8Mppc1CO:1734156602750).
 
+Ссылка на [**Руководство пользователя**](https://drive.usercontent.google.com/download?id=1KqXk7SrEtKIaC2-jMXnihzJ8p53xfEUJ&export=download&authuser=0&confirm=t&uuid=e4f31712-2a16-48eb-bd5c-e1591d593a4e&at=APvzH3rKKF53iz_PsQrNX2e-ag7W:1735038989476).
