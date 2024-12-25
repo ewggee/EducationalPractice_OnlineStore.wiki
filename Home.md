@@ -3,6 +3,6 @@
 3. Скачать [Спецификацию](https://drive.usercontent.google.com/download?id=1olvwpqeqerrRc1l0Artqewu8NcaqC0Pn&export=download&authuser=0&confirm=t&uuid=b4b1b9aa-7edf-4ad4-bd7e-5904d786093f&at=APvzH3rHATv1QrzwkDQO8Mppc1CO:1734156602750)
 4. Перейти к [Диаграмме вариантов использования](https://github.com/s0cutegirl/EducationalPractice_OnlineStore/wiki/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D0%BE%D0%B2-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F)
 5. Перейти к [Макетам приложения](https://github.com/s0cutegirl/EducationalPractice_OnlineStore/wiki/%D0%9C%D0%B0%D0%BA%D0%B5%D1%82%D1%8B)
-6. Перейти к [Коду](https://github.com/[s0cutegirl/EducationalPractice_OnlineStore](https://github.com/s0cutegirl/EducationalPractice_OnlineStore))
+6. Перейти к [Коду](https://github.com/s0cutegirl/EducationalPractice_OnlineStore)
 7. Перейти к [Тестированию](https://github.com/s0cutegirl/EducationalPractice_OnlineStore/wiki/%D0%A2%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)
 8. Перейти к [Руководству пользователя](https://drive.usercontent.google.com/download?id=1KqXk7SrEtKIaC2-jMXnihzJ8p53xfEUJ&export=download&authuser=0&confirm=t&uuid=e4f31712-2a16-48eb-bd5c-e1591d593a4e&at=APvzH3rKKF53iz_PsQrNX2e-ag7W:1735038989476)
